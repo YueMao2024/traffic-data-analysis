@@ -1,0 +1,12 @@
+.venv/
+__pycache__/
+*.pyc
+.DS_Store
+.streamlit/
+work/
+data/processed/*.csv
+data/raw/*.zip
+outputs/*.joblib
+outputs/prediction_result.csv
+!outputs/.gitkeep
+!outputs/model_metrics.csv
